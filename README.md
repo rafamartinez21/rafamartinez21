@@ -1,8 +1,8 @@
 # Rafael Martínez Muñoz
 
-Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR) y estudiante de 3.er curso de Ingeniería Informática en la UCLM, en la rama de Ingeniería del Software. Combino sistemas, redes y ciberseguridad con el desarrollo de software.
+Estudiante de 3.er curso de Ingeniería Informática en la UCLM, en la rama de Ingeniería del Software y con asignaturas de 4.º ya en curso, y Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR). Combino el desarrollo de software con sistemas, redes y ciberseguridad.
 
-**Busco prácticas curriculares (12 ECTS) para el verano de 2027**, preferiblemente en Tomelloso y alrededores.
+**Busco prácticas curriculares del Grado (12 ECTS) para el verano de 2027**, preferiblemente en Tomelloso y alrededores.
 
 ## Proyectos destacados
 
